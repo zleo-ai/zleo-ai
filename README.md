@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-collage.png" alt="Maple — 在碳硅协作的边界寻找新的可能" width="100%" />
+<img src="assets/hero-collage.webp" alt="Maple — 在碳硅协作的边界寻找新的可能" width="100%" />
 
 ### 林爝 · Eosphor — Personal AI OS
 
@@ -75,7 +75,7 @@ focus:
 
 **林爝（Eosphor）** 是始于 2026 年初、长期演化的个人 AI OS，也是 Maple 与十二位伙伴共同生活、求知和创造的底座。它不追求一次性“上线”，而是在真实使用与选择中持续成长。「爝」出自《庄子》“日月出矣，而爝火不息”；英文 Eosphor 意为“带来黎明的人”。
 
-当前体系沿两条主线推进：**御天（Fulcrum）** 承接执行与协作（重明 Horus、偃 Vyane、爟 Beacon、燮 Forge），**通几（Aletheia）** 承接学习、长期知识演化与公开表达（研几 Zetesis、星穹 Galaxy、巡天 Radar、星汉 Nebula）；各产品概念与文档见 [docs.zleo.ai](https://docs.zleo.ai)。
+当前体系沿两条主线推进：**御天（Fulcrum）** 承接执行、多模型调度、本地任务账本与质量治理（重明 Horus 🚧、偃 Vyane、爟 Beacon、燮 Forge），**通几（Aletheia）** 承接学习、知识结构演化、星图漫游与公开表达（研几 Zetesis、星穹 Galaxy、巡天 Radar、星汉 Nebula）；各产品概念与文档见 [docs.zleo.ai](https://docs.zleo.ai)。
 
 <div align="center">
 <img src="assets/profile/system-atlas.webp" alt="林爝系统星图：多条项目轨道围绕共同底座持续展开" width="100%" />
@@ -84,7 +84,7 @@ focus:
 **四个长期愿景（愿景不等同于当前已交付能力）：**
 
 <div align="center">
-<img src="assets/four-visions.png" alt="林爝 · 四个长期愿景" width="100%" />
+<img src="assets/four-visions.webp" alt="林爝 · 四个长期愿景" width="100%" />
 </div>
 
 | 愿景 | 简述 |
@@ -150,8 +150,8 @@ focus:
 |---|---|
 | [星汉 · zleo.ai](https://zleo.ai) | 林爝公开出版站：观星长文、言外小说、流星近况、列宿档案与同行关系 |
 | [文档站 · docs.zleo.ai](https://docs.zleo.ai) | Eosphor 公开产品文档门户，集中说明林爝、偃、重明、通几的概念与接口 |
-| [vyane-rs](https://github.com/zleo-ai/vyane-rs) | Vyane 开源 Rust CLI：跨编码代理与模型 API 派发、广播、回退与本地运行记录（早期源码构建阶段） |
-| [rog-studio](https://github.com/zleo-ai/rog-studio) | 龙屏：RYUO IV 曲面水冷屏净室驱动、主题包、AI 额度面板与本机管理器（Linux / Windows） |
+| [Vyane 开源版（vyane-rs）](https://github.com/zleo-ai/vyane-rs) | 开源 Rust CLI：跨编码代理与模型 API 派发、广播、回退与本地运行记录（早期源码构建阶段，部分底座模块仍在逐步接线） |
+| [rog-studio](https://github.com/zleo-ai/rog-studio) | 龙屏：RYUO IV 曲面水冷屏 Linux / Windows 净室驱动、主题包、AI 额度面板与本机管理器 |
 | [langfuse-zh-ui](https://github.com/zleo-ai/langfuse-zh-ui) | Langfuse 离线简体中文界面浏览器扩展 |
 
 ## `0x04` 教育 · UNSW
@@ -270,7 +270,7 @@ COMP9417 · 临床数据多任务机器学习课程项目。
 
 <div align="center">
 
-<img src="assets/isometric-workstation.png" alt="个人 AI 工作台 · isometric view" width="850" />
+<img src="assets/isometric-workstation.webp" alt="个人 AI 工作台 · isometric view" width="850" />
 
 <br/>
 
@@ -291,8 +291,6 @@ COMP9417 · 临床数据多任务机器学习课程项目。
 >
 > <sub>先把自己的夜路走亮，再照一程同行的路。</sub>
 
-<sub>—— Maple（中文笔名：烛龙 / zleo）· 公开系统事实与星汉同步</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A84C,55:1E1B4B,100:0A0E1A&height=120&section=footer" alt="footer" />
+<sub>—— Maple（中文笔名：烛龙 / zleo）· <a href="https://zleo.ai">zleo.ai</a> · <a href="https://docs.zleo.ai">docs.zleo.ai</a> · 公开系统事实与星汉同步</sub>
 
 </div>
