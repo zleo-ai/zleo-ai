@@ -10,9 +10,9 @@ const snapshot = JSON.parse(snapshotRaw);
 const publicBase = 'https://nebula.zleo.ai';
 const source = {
   repository: 'zleo-ai/nebula',
-  commit: '905774c42c0279cdf4e7debc1e091da7a318a9cd',
+  commit: '6098726a62e2fb6b398c85fbff58b7254a277980',
   path: 'src/data/system.json',
-  sha256: '0f1cc06a9c472f09e20570d8479340e2ec6725af2a7aece5995f9a938272bee4',
+  sha256: '31983f1f89e92dec3b28abe31e8cf58eddebdb6194d0c4e5fff82d2aaaac3ae9',
 };
 const groups = ['system', 'engine', 'product', 'vision'];
 const startMarker = '<!-- eosphor-system-module:start -->';
@@ -43,7 +43,8 @@ function renderSystemModule(system) {
   ];
 
   for (const agent of system.agents) {
-    lines.push(`- **${agent.zh} · ${agent.en}** · ${agent.role} — ${agent.desc}`);
+    const label = agent.en && agent.en !== agent.zh ? `${agent.zh} · ${agent.en}` : agent.zh;
+    lines.push(`- **${label}** · ${agent.role} — ${agent.desc}`);
   }
 
   lines.push('', '### 项目星座 · Projects', '');
