@@ -10,6 +10,7 @@
   <a href="https://zleo.ai"><img src="https://img.shields.io/badge/星汉-zleo.ai-C9A84C?style=for-the-badge&labelColor=0A0E1A&logo=astro&logoColor=white" alt="zleo.ai" /></a>
   <a href="https://docs.zleo.ai"><img src="https://img.shields.io/badge/文档站-docs.zleo.ai-93C5FD?style=for-the-badge&labelColor=0A0E1A&logo=readthedocs&logoColor=white" alt="docs.zleo.ai" /></a>
   <a href="https://github.com/zleo-ai"><img src="https://img.shields.io/badge/GitHub-zleo--ai-E2E8F8?style=for-the-badge&labelColor=0A0E1A&logo=github&logoColor=black" alt="github" /></a>
+  <a href="https://github.com/eosphor-ai"><img src="https://img.shields.io/badge/Eosphor-eosphor--ai-D4B86A?style=for-the-badge&labelColor=0A0E1A&logo=github&logoColor=white" alt="eosphor-ai" /></a>
 </p>
 
 </div>
